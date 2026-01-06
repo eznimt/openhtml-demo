@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Open HTML to PDF Template</title>
+    <style>
+        body {
+            font-family: sans-serif;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+        th, td {
+            border: 1px #c0c0c0 solid;
+            padding: 4px;
+        }
+    </style>
+</head>
+<body>
+<h3>Länder</h3>
+<span>Es folgt eine Tabelle mehrerer Länder</span>
+<br/><br/>
+<table>
+    <tr>
+        <th>Land</th>
+        <th>Fläche (km²)</th>
+        <th>Einwohnerzahl</th>
+        <th>Hauptstadt</th>
+        <th>Anzahl der Nachbarländer</th>
+    </tr>
+    {{#each countryList}}
+        <tr>
+            <td>{{this.name}}</td>
+            <td>{{this.area}}</td>
+            <td>{{this.inhabitants}}</td>
+            <td>{{this.capitalCity}}</td>
+            <td>{{this.neighbours}}</td>
+        </tr>
+    {{/each}}
+</table>
+</body>
+</html>
