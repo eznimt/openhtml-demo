@@ -25,7 +25,7 @@ public class Main {
         log.info("Starting with OpenHTMLtoPDF");
         HtmlToPdfTransformer htmlToPdfTransformer = new HtmlToPdfTransformer();
         InputStream result = htmlToPdfTransformer.transform("template", params);
-        FileUtils.copyInputStreamToFile(result, new File("pdf/openhtmltopdf/document.pdf"));
+        FileUtils.copyInputStreamToFile(result, new File("pdf/document.pdf"));
 
         log.info("OpenHTMLtoPDF finished!");
     }
